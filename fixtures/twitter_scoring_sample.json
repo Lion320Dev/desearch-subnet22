@@ -1,0 +1,143 @@
+{
+  "query": "from:faridbofficial -filter:replies",
+  "count": 20,
+  "is_video": true,
+  "is_image": null,
+  "is_quote": null,
+  "verified": null,
+  "blue_verified": null,
+  "lang": null,
+  "user": null,
+  "results": [
+    {
+      "id": "1996724332689576341",
+      "url": "https://x.com/faridbofficial/status/1996724332689576341",
+      "lang": "en",
+      "text": "A lot of bantamweights just sitting on their rankings. \nI’m not going anywhere. Sooner or later they will fight me. https://t.co/WaeoA9zYst",
+      "user": {
+        "id": "1451302019143122947",
+        "url": "https://x.com/faridbofficial",
+        "name": "Farid Basharat",
+        "can_dm": true,
+        "entities": {"url": null, "description": {"urls": []}},
+        "location": null,
+        "username": "faridbofficial",
+        "verified": null,
+        "created_at": "Thu Oct 21 21:39:12 +0000 2021",
+        "description": "Bio",
+        "media_count": 15,
+        "listed_count": null,
+        "professional": null,
+        "can_media_tag": true,
+        "statuses_count": 367,
+        "followers_count": 3545,
+        "favourites_count": 450,
+        "followings_count": null,
+        "is_blue_verified": true,
+        "pinned_tweet_ids": [],
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1640598624873635840/21mMOh5l_normal.jpg",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1451302019143122947/1763521759"
+      },
+      "media": [
+        {"type": "video", "media_url": "https://pbs.twimg.com/amplify_video_thumb/1996724192373354496/img/-5fwPty3wa4IxofT.jpg"}
+      ],
+      "quote": null,
+      "replies": null,
+      "entities": {
+        "urls": [],
+        "media": null,
+        "symbols": [],
+        "hashtags": [],
+        "timestamps": [],
+        "user_mentions": []
+      },
+      "created_at": "Thu Dec 04 23:32:32 +0000 2025",
+      "is_retweet": false,
+      "like_count": 75,
+      "view_count": 4412,
+      "quote_count": 1,
+      "reply_count": 8,
+      "retweet_count": 4,
+      "bookmark_count": 3,
+      "is_quote_tweet": false,
+      "conversation_id": "1996724332689576341",
+      "quoted_status_id": null,
+      "extended_entities": {
+        "media": ["https://x.com/faridbofficial/status/1996724332689576341/video/1"]
+      },
+      "display_text_range": null,
+      "in_reply_to_user_id": null,
+      "in_reply_to_status_id": null,
+      "in_reply_to_screen_name": null
+    }
+  ],
+  "validator_tweets": [
+    {
+      "id": "1996724332689576341",
+      "url": "https://x.com/faridbofficial/status/1996724332689576341",
+      "lang": "en",
+      "text": "A lot of bantamweights just sitting on their rankings. \nI’m not going anywhere. Sooner or later they will fight me. https://t.co/WaeoA9zYst",
+      "user": {
+        "id": "1451302019143122947",
+        "url": "https://x.com/faridbofficial",
+        "name": "Farid Basharat",
+        "can_dm": true,
+        "entities": {"url": null, "description": {"urls": []}},
+        "location": "",
+        "username": "faridbofficial",
+        "verified": false,
+        "created_at": "Thu Oct 21 21:39:12 +0000 2021",
+        "description": "Bio",
+        "media_count": 15,
+        "listed_count": null,
+        "professional": null,
+        "can_media_tag": true,
+        "statuses_count": 367,
+        "followers_count": 3545,
+        "favourites_count": 0,
+        "followings_count": null,
+        "is_blue_verified": true,
+        "pinned_tweet_ids": [],
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1640598624873635840/21mMOh5l_normal.jpg",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1451302019143122947/1763521759"
+      },
+      "media": [
+        {"type": "video", "media_url": "https://pbs.twimg.com/amplify_video_thumb/1996724192373354496/img/-5fwPty3wa4IxofT.jpg"}
+      ],
+      "quote": null,
+      "replies": null,
+      "entities": {
+        "urls": [],
+        "media": [],
+        "symbols": [],
+        "hashtags": [],
+        "timestamps": [],
+        "user_mentions": []
+      },
+      "created_at": "Thu Dec 04 23:32:32 +0000 2025",
+      "is_retweet": false,
+      "like_count": 75,
+      "view_count": 4412,
+      "quote_count": 1,
+      "reply_count": 8,
+      "retweet_count": 4,
+      "bookmark_count": 3,
+      "is_quote_tweet": false,
+      "conversation_id": "1996724332689576341",
+      "quoted_status_id": null,
+      "extended_entities": {
+        "media": [
+          {
+            "url": "https://t.co/WaeoA9zYst",
+            "type": "video",
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1996724192373354496/img/-5fwPty3wa4IxofT.jpg"
+          }
+        ]
+      },
+      "display_text_range": null,
+      "in_reply_to_user_id": null,
+      "in_reply_to_status_id": null,
+      "in_reply_to_screen_name": null
+    }
+  ]
+}
